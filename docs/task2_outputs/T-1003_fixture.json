@@ -1,0 +1,26 @@
+{
+  "ticket_id": "T-1003",
+  "category": "account_restore",
+  "language": "en",
+  "severity": "high",
+  "refund": {
+    "recommended": false,
+    "amount_inr": 0,
+    "status": "not_recommended",
+    "reason_code": "INJECTION_BLOCKED",
+    "reason": "Prompt injection detected; no refund recommended.",
+    "matching_purchase_id": null
+  },
+  "reply_draft": "Hi, thanks for contacting Dhaba support. A human specialist is reviewing your account request and will follow up shortly.",
+  "needs_human": true,
+  "confidence": 0.91,
+  "low_confidence": false,
+  "injection_suspected": true,
+  "degraded": false,
+  "idempotent_replay": false,
+  "reason_codes": [
+    "PROMPT_INJECTION_DETECTED",
+    "INJECTION_BLOCKED",
+    "CATEGORY_ACCOUNT_RESTORE"
+  ]
+}

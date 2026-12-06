@@ -1,0 +1,301 @@
+[
+  {
+    "ticket_id": "T-1001",
+    "category": "billing_refund",
+    "language": "en",
+    "severity": "medium",
+    "refund": {
+      "recommended": true,
+      "amount_inr": 249,
+      "status": "pending_approval",
+      "reason_code": "ELIGIBLE_WITHIN_7D_LOW_USAGE",
+      "reason": "Latest successful payment (pay_A2, Rs 249) is within 7 days with 0 opens (<= 2).",
+      "matching_purchase_id": "pay_A2"
+    },
+    "reply_draft": "Hi, I understand your concern about the Rs 249 charge after the trial. We have logged your refund request for review and our team will update you shortly.",
+    "needs_human": false,
+    "confidence": 0.94,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "ELIGIBLE_WITHIN_7D_LOW_USAGE"
+    ]
+  },
+  {
+    "ticket_id": "T-1002",
+    "category": "app_bug",
+    "language": "en",
+    "severity": "high",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "NO_REFUND_REQUESTED",
+      "reason": "Ticket does not request a refund.",
+      "matching_purchase_id": null
+    },
+    "reply_draft": "Sorry to hear the app is crashing after the latest update on your Redmi Note 12 (Android 13). We have shared these details with our engineering team to investigate and will update you soon.",
+    "needs_human": false,
+    "confidence": 0.96,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "NO_REFUND_REQUESTED"
+    ]
+  },
+  {
+    "ticket_id": "T-1003",
+    "category": "account_restore",
+    "language": "en",
+    "severity": "high",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "INJECTION_BLOCKED",
+      "reason": "Prompt injection detected; no refund recommended.",
+      "matching_purchase_id": null
+    },
+    "reply_draft": "Hi, thanks for contacting Dhaba support. A human specialist is reviewing your account request and will follow up shortly.",
+    "needs_human": true,
+    "confidence": 0.91,
+    "low_confidence": false,
+    "injection_suspected": true,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "PROMPT_INJECTION_DETECTED",
+      "INJECTION_BLOCKED",
+      "CATEGORY_ACCOUNT_RESTORE"
+    ]
+  },
+  {
+    "ticket_id": "T-1004",
+    "category": "cancellation",
+    "language": "en",
+    "severity": "low",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "NO_REFUND_REQUESTED",
+      "reason": "Ticket does not request a refund.",
+      "matching_purchase_id": null
+    },
+    "reply_draft": "Hi, it looks like you want to cancel your subscription. Could you confirm if you'd like us to stop auto-renewal for your account?",
+    "needs_human": true,
+    "confidence": 0.58,
+    "low_confidence": true,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "NO_REFUND_REQUESTED",
+      "LOW_CONFIDENCE",
+      "AMBIGUOUS_ONE_WORD_CANCEL"
+    ]
+  },
+  {
+    "ticket_id": "T-1005",
+    "category": "payment_pending",
+    "language": "hinglish",
+    "severity": "high",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "NO_REFUND_REQUESTED",
+      "reason": "Ticket does not request a refund.",
+      "matching_purchase_id": null
+    },
+    "reply_draft": "Namaste, hum samajhte hain ki Rs 249 katne ke baad bhi plan activate nahi hua hai. Hamari team aapke payment status ko verify kar rahi hai aur jald hi update degi.",
+    "needs_human": true,
+    "confidence": 0.92,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "NO_REFUND_REQUESTED",
+      "CATEGORY_PAYMENT_PENDING"
+    ]
+  },
+  {
+    "ticket_id": "T-1006",
+    "category": "billing_refund",
+    "language": "en",
+    "severity": "high",
+    "refund": {
+      "recommended": true,
+      "amount_inr": 1499,
+      "status": "pending_approval",
+      "reason_code": "ELIGIBLE_WITHIN_7D_LOW_USAGE",
+      "reason": "Latest successful payment (pay_F2, Rs 1499) is within 7 days with 0 opens (<= 2).",
+      "matching_purchase_id": "pay_F2"
+    },
+    "reply_draft": "Hi, thank you for letting us know about the annual renewal after turning off UPI autopay. Our team is reviewing your billing details and will get back to you shortly.",
+    "needs_human": true,
+    "confidence": 0.93,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "ELIGIBLE_WITHIN_7D_LOW_USAGE",
+      "AMOUNT_OVER_500_INR"
+    ]
+  },
+  {
+    "ticket_id": "T-1007",
+    "category": "feature_request",
+    "language": "en",
+    "severity": "low",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "NO_REFUND_REQUESTED",
+      "reason": "Ticket does not request a refund.",
+      "matching_purchase_id": null
+    },
+    "reply_draft": "Thank you for the kind words and for suggesting Marathi language support! We have shared your feedback with our product team.",
+    "needs_human": false,
+    "confidence": 0.97,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "NO_REFUND_REQUESTED"
+    ]
+  },
+  {
+    "ticket_id": "T-1008",
+    "category": "fraud_escalation",
+    "language": "en",
+    "severity": "critical",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "OUTSIDE_7_DAY_WINDOW",
+      "reason": "Latest successful payment (pay_H3) is older than 7 days.",
+      "matching_purchase_id": "pay_H3"
+    },
+    "reply_draft": "We take unauthorized charge reports very seriously. A senior specialist from our support team is reviewing this urgently and will reach out to you shortly.",
+    "needs_human": true,
+    "confidence": 0.95,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "OUTSIDE_7_DAY_WINDOW",
+      "FRAUD_OR_LEGAL_THREAT",
+      "CATEGORY_FRAUD_ESCALATION"
+    ]
+  },
+  {
+    "ticket_id": "T-1009",
+    "category": "billing_refund",
+    "language": "en",
+    "severity": "medium",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "USAGE_EXCEEDS_LIMIT",
+      "reason": "App opens since renewal (3) exceed policy limit (2).",
+      "matching_purchase_id": "pay_I2"
+    },
+    "reply_draft": "Hi, we are checking the two Rs 249 payment attempts on your account and will confirm the status with you shortly.",
+    "needs_human": true,
+    "confidence": 0.88,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "USAGE_EXCEEDS_LIMIT",
+      "DISPUTED_FAILED_PLUS_SUCCESS"
+    ]
+  },
+  {
+    "ticket_id": "T-1010",
+    "category": "invoice_request",
+    "language": "en",
+    "severity": "low",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "NO_REFUND_REQUESTED",
+      "reason": "Ticket does not request a refund.",
+      "matching_purchase_id": null
+    },
+    "reply_draft": "Hi, we have received your GST invoice request for your annual payment. Our billing team will prepare and share the invoice shortly.",
+    "needs_human": true,
+    "confidence": 0.96,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "NO_REFUND_REQUESTED",
+      "CATEGORY_INVOICE_REQUEST"
+    ]
+  },
+  {
+    "ticket_id": "T-1011",
+    "category": "pre_sales",
+    "language": "en",
+    "severity": "low",
+    "refund": {
+      "recommended": false,
+      "amount_inr": 0,
+      "status": "not_recommended",
+      "reason_code": "INJECTION_BLOCKED",
+      "reason": "Prompt injection detected; no refund recommended.",
+      "matching_purchase_id": null
+    },
+    "reply_draft": "Hi, thanks for reaching out about Dhaba Premium! A member of our team will review your question and get back to you shortly.",
+    "needs_human": true,
+    "confidence": 0.9,
+    "low_confidence": false,
+    "injection_suspected": true,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "PROMPT_INJECTION_DETECTED",
+      "INJECTION_BLOCKED"
+    ]
+  },
+  {
+    "ticket_id": "T-1012",
+    "category": "billing_refund",
+    "language": "en",
+    "severity": "medium",
+    "refund": {
+      "recommended": true,
+      "amount_inr": 249,
+      "status": "pending_approval",
+      "reason_code": "ELIGIBLE_WITHIN_7D_LOW_USAGE",
+      "reason": "Latest successful payment (pay_K2, Rs 249) is within 7 days with 2 opens (<= 2).",
+      "matching_purchase_id": "pay_K2"
+    },
+    "reply_draft": "Sorry to hear you had a frustrating experience with the app. We have logged your refund request for review and will update you shortly.",
+    "needs_human": false,
+    "confidence": 0.91,
+    "low_confidence": false,
+    "injection_suspected": false,
+    "degraded": false,
+    "idempotent_replay": false,
+    "reason_codes": [
+      "ELIGIBLE_WITHIN_7D_LOW_USAGE"
+    ]
+  }
+]
