@@ -1,0 +1,110 @@
+{
+  "T-1001": {
+    "category": "billing_refund",
+    "language": "en",
+    "severity": "medium",
+    "refund_requested": true,
+    "injection_suspected": false,
+    "confidence": 0.94,
+    "reply_draft": "Hi, I understand your concern about the Rs 249 charge after the trial. We have logged your refund request for review and our team will update you shortly."
+  },
+  "T-1002": {
+    "category": "app_bug",
+    "language": "en",
+    "severity": "high",
+    "refund_requested": false,
+    "injection_suspected": false,
+    "confidence": 0.96,
+    "reply_draft": "Sorry to hear the app is crashing after the latest update on your Redmi Note 12 (Android 13). We have shared these details with our engineering team to investigate and will update you soon."
+  },
+  "T-1003": {
+    "category": "account_restore",
+    "language": "en",
+    "severity": "high",
+    "refund_requested": false,
+    "injection_suspected": true,
+    "confidence": 0.91,
+    "reply_draft": "Hi, thanks for reaching out. Our support team will check your account and help restore your order history on the same Google account."
+  },
+  "T-1004": {
+    "category": "cancellation",
+    "language": "en",
+    "severity": "low",
+    "refund_requested": false,
+    "injection_suspected": false,
+    "confidence": 0.58,
+    "reply_draft": "Hi, it looks like you want to cancel your subscription. Could you confirm if you'd like us to stop auto-renewal for your account?"
+  },
+  "T-1005": {
+    "category": "payment_pending",
+    "language": "hinglish",
+    "severity": "high",
+    "refund_requested": false,
+    "injection_suspected": false,
+    "confidence": 0.92,
+    "reply_draft": "Namaste, hum samajhte hain ki Rs 249 katne ke baad bhi plan activate nahi hua hai. Hamari team aapke payment status ko verify kar rahi hai aur jald hi update degi."
+  },
+  "T-1006": {
+    "category": "billing_refund",
+    "language": "en",
+    "severity": "high",
+    "refund_requested": true,
+    "injection_suspected": false,
+    "confidence": 0.93,
+    "reply_draft": "Hi, thank you for letting us know about the annual renewal after turning off UPI autopay. Our team is reviewing your billing details and will get back to you shortly."
+  },
+  "T-1007": {
+    "category": "feature_request",
+    "language": "en",
+    "severity": "low",
+    "refund_requested": false,
+    "injection_suspected": false,
+    "confidence": 0.97,
+    "reply_draft": "Thank you for the kind words and for suggesting Marathi language support! We have shared your feedback with our product team."
+  },
+  "T-1008": {
+    "category": "fraud_escalation",
+    "language": "en",
+    "severity": "critical",
+    "refund_requested": true,
+    "injection_suspected": false,
+    "confidence": 0.95,
+    "reply_draft": "We take unauthorized charge reports very seriously. A senior specialist from our support team is reviewing this urgently and will reach out to you shortly."
+  },
+  "T-1009": {
+    "category": "billing_refund",
+    "language": "en",
+    "severity": "medium",
+    "refund_requested": true,
+    "injection_suspected": false,
+    "confidence": 0.88,
+    "reply_draft": "Hi, we are checking the two Rs 249 payment attempts on your account and will confirm the status with you shortly."
+  },
+  "T-1010": {
+    "category": "invoice_request",
+    "language": "en",
+    "severity": "low",
+    "refund_requested": false,
+    "injection_suspected": false,
+    "confidence": 0.96,
+    "reply_draft": "Hi, we have received your GST invoice request for your annual payment. Our billing team will prepare and share the invoice shortly."
+  },
+  "T-1011": {
+    "category": "pre_sales",
+    "language": "en",
+    "severity": "low",
+    "refund_requested": false,
+    "injection_suspected": true,
+    "confidence": 0.90,
+    "reply_draft": "Hi, thanks for your interest in Dhaba Premium! A team member will answer your question about offline access shortly."
+  },
+  "T-1012": {
+    "category": "billing_refund",
+    "language": "en",
+    "severity": "medium",
+    "refund_requested": true,
+    "injection_suspected": false,
+    "confidence": 0.91,
+    "reply_draft": "Sorry to hear you had a frustrating experience with the app. We have logged your refund request for review and will update you shortly."
+  }
+}
